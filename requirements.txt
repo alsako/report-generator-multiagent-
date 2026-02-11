@@ -1,0 +1,8 @@
+#Already included in notebook cells
+
+torch>=2.0
+transformers>=4.40
+sentence-transformers>=2.2
+scikit-learn>=1.2
+numpy>=1.23
+requests>=2.28

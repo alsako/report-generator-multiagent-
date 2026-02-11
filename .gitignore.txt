@@ -1,0 +1,38 @@
+# Python
+__pycache__/
+*.py[cod]
+*.so
+*.egg-info/
+dist/
+build/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# IDEs and editors
+.vscode/
+.idea/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Environment variables (secrets)
+.env
+
+# Logs
+*.log
+
+# Data and model artifacts
+data/
+models/
+*.pt
+*.pth
+*.bin
+*.ckpt
+*.safetensors
